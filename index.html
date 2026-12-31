@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Block Watch (beta) | The Slopes Community</title>
+<meta name="claude:search" content="Beta sign-up page for The Slopes Block Watch. A home owner picks their address, sees their zone on a map, reads the rules of engagement and tries the sign-up form. Nothing entered is saved.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #729363; color: #373737; font: 300 15px/1.65 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  a { color: #4f7f27; font-weight: 700; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .beta { background: #fff3c4; color: #4a3b00; text-align: center; padding: 8px 12px; font-weight: 500; font-size: 13px; }
+  #page { max-width: 1000px; margin: 24px auto; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+  header { border-top: 2px solid #bbb; }
+  h1.site-title { margin: 0; padding: 48px 7.6% 4px; font-size: 30px; line-height: 1.3; }
+  h1.site-title a { color: #000; }
+  .banner { display: block; width: 100%; aspect-ratio: 1000 / 339; object-fit: cover; background: linear-gradient(#cfe0ee 0%, #9bb3bd 45%, #5f7d4a 46%, #34502c 100%); }
+  nav { background: linear-gradient(#252525, #0a0a0a); box-shadow: 0 1px 2px rgba(0,0,0,.4); padding: 0 6.5%; display: flex; flex-wrap: wrap; }
+  nav a { color: #eee; font-size: 13px; padding: 0 16px; line-height: 3.4; text-transform: uppercase; }
+  nav a.current { background: #f9f9f9; color: #373737; }
+  main { display: flex; gap: 8%; padding: 34px 7.6% 30px; }
+  article { flex: 1; min-width: 0; }
+  aside { width: 210px; flex: none; font-size: 13px; }
+  aside h3 { color: #666; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 8px; }
+  aside ul { padding-left: 16px; margin: 0 0 28px; list-style: square; }
+  .lead { color: #4a8a5c; font-weight: 700; font-size: 17px; }
+  h2 { font-size: 20px; color: #000; margin: 32px 0 10px; line-height: 1.3; }
+  label, legend { display: block; font-weight: 700; margin: 16px 0 4px; padding: 0; }
+  input[type=text], input[type=tel], input[type=password], select { width: 100%; max-width: 420px; padding: 10px; border: 1px solid #bbb; border-radius: 3px; font: inherit; font-size: 16px; background: #fff; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  .choice { display: flex; gap: 8px; align-items: flex-start; font-weight: 300; margin: 6px 0; }
+  .choice input { margin-top: 6px; }
+  button { margin-top: 18px; background: #222; color: #eee; border: 0; border-radius: 3px; padding: 11px 22px; font: 700 13px "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; cursor: pointer; }
+  button:hover { background: #4a8a5c; }
+  button:disabled { opacity: .6; cursor: wait; }
+  .zonebox { margin-top: 12px; padding: 12px 14px; border-left: 10px solid var(--c); background: #f4f6f2; max-width: 420px; }
+  .green { --c: #5cb85c; } .yellow { --c: #f2d024; } .blue { --c: #35b8d8; } .pink { --c: #ee85b5; } .orange { --c: #f39a2d; }
+  .msg { margin-top: 14px; font-weight: 500; }
+  .error { color: #a40000; }
+  .done { background: #eef5ea; border: 1px solid #9bbf8a; padding: 16px; margin-top: 16px; }
+  img.map { width: 100%; height: auto; border: 1px solid #ddd; }
+  .rules { border: 1px solid #9bbf8a; background: #f4f8f1; padding: 4px 18px; } .rules li { margin: 6px 0; }
+  .hp { position: absolute; left: -9999px; }
+  footer { border-top: 1px solid #ddd; text-align: center; font-size: 12px; color: #666; padding: 18px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 760px) {
+    #page { margin: 0; } h1.site-title { padding: 20px 20px 4px; font-size: 24px; }
+    main { display: block; padding: 20px; } aside { width: auto; margin-top: 32px; } nav { padding: 0 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="beta" id="betaBar">BETA for board review. Nothing you enter is saved or sent.</div>
+<div id="page">
+<header>
+  <h1 class="site-title"><a href="https://theslopes.ca/">The Slopes Community</a></h1>
+  <img class="banner" alt="View west over the trees to the mountains" src="header.jpg">
+  <nav>
+    <a href="https://theslopes.ca/">Home</a>
+    <a href="https://theslopes.ca/newsletter/">Slopes Newsletter</a>
+    <a href="https://theslopes.ca/socialclubs/">Community Life</a>
+    <a href="https://theslopes.ca/slopes-gallery/">Slopes Gallery</a>
+    <a href="https://theslopes.ca/buying-here/">Buying Here</a>
+    <a href="https://theslopes.ca/community-overview/">Community Overview</a>
+    <a href="https://theslopes.ca/about-us/">About Us</a>
+    <a class="current" href="#">Block Watch</a>
+  </nav>
+</header>
+<main>
+<article>
+  <p class="lead">THE SLOPES Block Watch brings neighbours together to look out for one another and help keep one of Calgary&rsquo;s best kept secrets safe.</p>
+
+  <section id="gate" hidden>
+    <h2>Home owners only</h2>
+    <form id="gateForm">
+      <label for="pw">Password</label>
+      <input type="password" id="pw" autocomplete="current-password" required>
+      <br><button type="submit">Enter</button>
+      <p class="msg error" id="gateMsg" role="alert"></p>
+    </form>
+  </section>
+
+  <div id="content">
+    <h2>How it works</h2>
+    <p>One WhatsApp Community with a community-wide <strong>announcements</strong> group for alerts and news, and five <strong>zone groups</strong> where nearby neighbours share observations. Choose your address to see your zone. You may also join one neighbouring zone.</p>
+
+    <h2>Zone map</h2>
+    <a href="zone-map.png"><img class="map" src="zone-map.png" alt="Map of The Slopes showing the Green, Yellow, Blue (shown as Cyan), Pink and Orange zones"></a>
+
+    <h2>Rules of engagement</h2>
+    <div class="rules">
+    <ol>
+      <li><strong>Police first.</strong> Call 911 for emergencies or 403-266-1234 for non-urgent matters, then share a heads-up in your group.</li>
+      <li><strong>Facts only.</strong> Report what you saw. No rumours, speculation or gossip.</li>
+      <li><strong>No accusations.</strong> Do not name or suggest suspects in the group.</li>
+      <li><strong>No identifying photos or video.</strong> Send anything showing people or licence plates to police, not to the group.</li>
+      <li><strong>No profiling or personal attacks.</strong> Be respectful of everyone.</li>
+      <li><strong>Do not investigate or confront.</strong> Leave investigation and enforcement to the police.</li>
+      <li><strong>Stay on topic.</strong> Zone groups are for safety matters.</li>
+    </ol>
+    <p>Captains may remove posts and, if needed, members. The groups are not monitored around the clock and do not replace calling 911.</p>
+    </div>
+
+    <h2>Be a good neighbour</h2>
+    <ul>
+      <li>Get to know your neighbours and watch each other&rsquo;s homes, particularly when someone is away.</li>
+      <li>Use good lighting, lock vehicles and doors, and keep valuables out of sight.</li>
+    </ul>
+
+    <h2>Privacy notice (draft)</h2>
+    <p>The Slopes Community Association collects your name, address, mobile number and zone choices only to confirm that you are an owner and to add you to the Block Watch WhatsApp groups. Access is limited to the board liaison, the program lead and zone captains. Sign-ups are stored using Google services and groups run on WhatsApp, both of which may hold information outside Canada. To correct or remove your details, or to ask a question about them, contact the board liaison.</p>
+    <h2>Sign up</h2>
+    <form id="signup" novalidate>
+      <label for="address">Your address</label>
+      <select id="address" required><option value="">Choose your address&hellip;</option></select>
+      <div id="zonebox" class="zonebox" aria-live="polite" hidden></div>
+      <fieldset id="secondSet" hidden><legend>Join a second zone? (optional)</legend><div id="second"></div></fieldset>
+      <label for="name">Your name</label>
+      <input type="text" id="name" autocomplete="name" maxlength="80">
+      <label for="mobile">Mobile number (used for WhatsApp)</label>
+      <input type="tel" id="mobile" autocomplete="tel" maxlength="20">
+      <div class="hp" aria-hidden="true"><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+      <label class="choice"><input type="checkbox" id="consent"> <span><strong>I approve.</strong> I have read and will follow the Rules of Engagement, and I agree to my details being used as described in the privacy notice. I understand that members of my groups can see my phone number.</span></label>
+      <button type="submit" id="send">Request to join</button>
+      <p class="msg error" id="formMsg" role="alert"></p>
+    </form>
+    <div id="done" class="done" role="status" hidden></div>
+
+  </div>
+</article>
+<aside>
+  <h3>Emergency</h3>
+  <ul><li><strong>911</strong> for emergencies</li><li><strong>403-266-1234</strong> police non-emergency</li></ul>
+  <h3>Updates</h3>
+  <ul><li><a href="https://theslopes.ca/newsletter/">Slopes Newsletter</a></li><li><a href="https://theslopes.ca/community-overview/keeping-you-posted-on-area-projects/">Keeping You Posted on Area Projects</a></li><li><a href="https://theslopes.ca/about-us/contact-us/">Contact Us</a></li></ul>
+</aside>
+</main>
+<footer>The Slopes Community Association</footer>
+</div>
+
+<script>
+// ---- Settings ------------------------------------------------------------
+const CONFIG = {
+  ENDPOINT: "",   // Leave empty for the beta. Paste the Apps Script web app URL to go live.
+  BETA_PASSWORD_SHA256: "69efc174016ccd8cb64a879850082a33c398178cf23dff10edadb8e761a9ba9c"   // Screen only. The live check is done by the back end.
+};
+// ---- Zones (keep in step with backend/Code.gs) ---------------------------
+const STREETS = {
+  DR: "Slopeview Drive SW", GV: "Slopes Grove SW", PT: "Slopes Point SW",
+  RD: "Slopes Road SW", GD: "Slopes Gardens SW"
+};
+const ZONES = {
+  green:  { name: "Green",  also: ["yellow"],
+    homes: { DR: [10,16,20,28,36,42,48,50], GV: [6] } },
+  yellow: { name: "Yellow", also: ["blue"],
+    homes: { GV: [10,11,15,16,19,20,22,23,27,28,31,32,35,36,39,40,43,44,52,53,56,57,61,62,65,68,69] } },
+  blue:   { name: "Blue",   also: ["yellow","orange","pink"],
+    homes: { DR: [61,67,72,80,88,92,100,247,251], PT: [33,41,45,49,53,57,61,77,78,85,86,93,94,98,101,109,110,117,118] } },
+  pink:   { name: "Pink",   also: ["orange","blue"],
+    homes: { RD: [29,30,32,33,37,38,41,42,45,46,49,50,53,57] } },
+  orange: { name: "Orange", also: ["blue","pink"],
+    homes: { DR: [120,125,128,129,133,136,139,142,148,154,160,166,171,172,180,186,187,192,193,198,199,205,206,211,214,217,219,222,223,228,229,233,234,235,240,243,246], GD: [1,4,5,8,9,13] } }
+};
+
+// ---- Page ----------------------------------------------------------------
+const $ = id => document.getElementById(id);
+const live = Boolean(CONFIG.ENDPOINT);
+let password = "";
+if (live) {            // the password screen applies to the live site only
+  $("betaBar").hidden = true;
+  $("content").hidden = true;
+  $("gate").hidden = false;
+}
+
+const homes = [];
+for (const [key, zone] of Object.entries(ZONES))
+  for (const [s, nums] of Object.entries(zone.homes))
+    for (const n of nums) homes.push({ street: STREETS[s], n, zone: key, address: n + " " + STREETS[s] });
+
+for (const street of Object.values(STREETS)) {
+  const group = document.createElement("optgroup");
+  group.label = street;
+  homes.filter(h => h.street === street).sort((a, b) => a.n - b.n)
+    .forEach(h => group.appendChild(new Option(h.address, h.address)));
+  $("address").appendChild(group);
+}
+
+async function post(data) {
+  const res = await fetch(CONFIG.ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+  return res.json();
+}
+
+$("gateForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("gateMsg").textContent = "";
+  const pw = $("pw").value;
+  try {
+    const ok = (await post({ action: "check", password: pw })).ok;
+    if (!ok) { $("gateMsg").textContent = "That password is not correct."; return; }
+    password = pw;
+    $("gate").hidden = true;
+    $("content").hidden = false;
+  } catch (err) {
+    $("gateMsg").textContent = "Could not check the password. Please try again.";
+  }
+});
+
+const current = () => homes.find(h => h.address === $("address").value);
+
+$("address").addEventListener("change", () => {
+  const home = current();
+  $("zonebox").hidden = $("secondSet").hidden = !home;
+  if (!home) return;
+  const zone = ZONES[home.zone];
+  $("zonebox").className = "zonebox " + home.zone;
+  $("zonebox").innerHTML = "Your zone is <strong>" + zone.name + "</strong>.";
+  $("second").innerHTML = ["", ...zone.also].map(k =>
+    '<label class="choice"><input type="radio" name="second" value="' + k + '"' + (k ? "" : " checked") + '> <span>' +
+    (k ? ZONES[k].name + " zone" : "No, just my own zone") + "</span></label>").join("");
+});
+
+$("signup").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("done").hidden = true;
+  const home = current();
+  const name = $("name").value.trim();
+  const mobile = $("mobile").value.trim();
+  const digits = mobile.replace(/\D/g, "");
+  const problem = !home ? "Please choose your address."
+    : !name ? "Please enter your name."
+    : !/^1?\d{10}$/.test(digits) ? "Please enter a 10-digit mobile number."
+    : !$("consent").checked ? "Please tick the approval box."
+    : "";
+  $("formMsg").textContent = problem;
+  if (problem) return;
+
+  const second = document.querySelector('input[name="second"]:checked').value;
+  const entry = { action: "signup", password, name, mobile, address: home.address, second, consent: true, website: $("website").value };
+  $("send").disabled = true;
+  try {
+    if (live) {
+      const reply = await post(entry);
+      if (!reply.ok) throw new Error(reply.error);
+    }
+    const zones = ZONES[home.zone].name + (second ? " and " + ZONES[second].name : "");
+    $("done").textContent = (live ? "Thank you. A zone captain will confirm your address and send your WhatsApp invitation. "
+                                  : "Beta test only: nothing was saved. A live request would be recorded for ") +
+      home.address + ", zone(s): " + zones + ".";
+    $("done").hidden = false;
+    $("signup").reset();
+    $("zonebox").hidden = $("secondSet").hidden = true;
+  } catch (err) {
+    $("formMsg").textContent = "Sorry, your request was not sent. " + (err.message || "Please try again.");
+  }
+  $("send").disabled = false;
+});
+</script>
+</body>
+</html>
