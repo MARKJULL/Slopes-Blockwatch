@@ -87,7 +87,7 @@
     <p>One WhatsApp Community with a community-wide <strong>announcements</strong> group for alerts and news, and five <strong>zone groups</strong> where nearby neighbours share observations. Choose your address to see your zone. You may also join one neighbouring zone.</p>
 
     <h2>Zone map</h2>
-    <a href="zone-map.png"><img class="map" src="zone-map.png" alt="Map of The Slopes showing the Green, Yellow, Blue (shown as Cyan), Pink and Orange zones"></a>
+    <a href="zone-map.png"><img class="map" src="zone-map.png" alt="Map of The Slopes showing the Green, Yellow, Cyan, Pink and Orange zones"></a>
 
     <h2>Rules of engagement</h2>
     <div class="rules">
@@ -154,9 +154,9 @@ const STREETS = {
 const ZONES = {
   green:  { name: "Green",  also: ["yellow"],
     homes: { DR: [10,16,20,28,36,42,48,50], GV: [6] } },
-  yellow: { name: "Yellow", also: ["blue"],
+  yellow: { name: "Yellow", also: ["green","blue"],
     homes: { GV: [10,11,15,16,19,20,22,23,27,28,31,32,35,36,39,40,43,44,52,53,56,57,61,62,65,68,69] } },
-  blue:   { name: "Blue",   also: ["yellow","orange","pink"],
+  blue:   { name: "Cyan",   also: ["yellow","orange","pink"],
     homes: { DR: [61,67,72,80,88,92,100,247,251], PT: [33,41,45,49,53,57,61,77,78,85,86,93,94,98,101,109,110,117,118] } },
   pink:   { name: "Pink",   also: ["orange","blue"],
     homes: { RD: [29,30,32,33,37,38,41,42,45,46,49,50,53,57] } },

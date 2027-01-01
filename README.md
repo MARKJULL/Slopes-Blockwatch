@@ -30,14 +30,13 @@ For the final site, the page can move to theslopes.ca behind a WordPress page pa
 | Home zone | May also join |
 |---|---|
 | Green | Yellow |
-| Yellow | Blue |
-| Blue | Yellow, Orange or Pink |
-| Pink | Orange or Blue |
-| Orange | Blue or Pink |
+| Yellow | Green or Cyan |
+| Cyan | Yellow, Orange or Pink |
+| Pink | Orange or Cyan |
+| Orange | Cyan or Pink |
 
 The zone lists appear in both `index.html` and `backend/Code.gs`. Change both together, then redeploy.
 
 ## To confirm
 - 187 Slopeview Drive is not on the zone map. It is listed here under Orange.
 - 247 is listed as Slopeview Drive (map and water list). The curb stop list shows 247 Slopes Point.
-- The map labels the Blue zone "Cyan".
